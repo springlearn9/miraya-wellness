@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gallery | Miraya Wellness</title>
-  <meta name="description" content="Explore the Miraya Wellness gallery featuring serene spaces, therapies, and wellness ambiance." />
+  <meta name="description" content="Explore the Miraya Wellness gallery featuring our massage and wellness services." />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#5f7a67" />
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
@@ -53,27 +53,36 @@
       <div class="container">
         <span class="eyebrow">Miraya Wellness Gallery</span>
         <h1>A Visual Journey of Serenity</h1>
-        <p>Explore our spaces, rituals, and signature wellness ambiance through a curated collection of spa-inspired moments.</p>
+        <p>Explore our massage and wellness services through a curated collection of spa-inspired moments.</p>
       </div>
     </section>
 
     <section>
       <div class="container gallery-grid">
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80" alt="Relaxing spa room with treatment bed" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80" alt="Spa ambiance with warm lighting" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80" alt="Thai therapy stretch session" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1200&q=80" alt="Aromatic spa oils and candles" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80" alt="Hydrotherapy spa setup" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1200&q=80" alt="Synchronized wellness massage" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1200&q=80" alt="Calm massage room interior" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=80" alt="Deep tissue therapy in progress" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1544168218-d527e4d5f8af?auto=format&fit=crop&w=1200&q=80" alt="Full body massage with warm towels" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80" alt="Spa tray with rolled towels and decor" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80" alt="Beauty and skin wellness treatment" loading="lazy" /></figure>
-        <figure class="gallery-item"><img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?auto=format&fit=crop&w=1200&q=80" alt="Natural wellness leaves and calming atmosphere" loading="lazy" /></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Jacuzzi massage image"><img src="assets/banner-jacuzzi-massage.jpeg" alt="Jacuzzi massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Four hand massage image"><img src="assets/banner-four-hand-massage.jpeg" alt="Four hand massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Thai massage image"><img src="assets/banner-thai-massage.jpeg" alt="Thai massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Deep tissue massage image"><img src="assets/banner-deep-tissue-massage.jpeg" alt="Deep tissue massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Hot oil massage image"><img src="assets/banner-hot-oil-massage.jpeg" alt="Hot oil massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Swedish massage image"><img src="assets/banner-swedish-massage.jpeg" alt="Swedish massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Full body massage image"><img src="assets/banner-full-body-massage.jpeg" alt="Full body massage at Miraya Wellness" loading="lazy" /></button></figure>
+        <figure class="gallery-item"><button type="button" class="gallery-open" aria-label="Open Foot massage image"><img src="assets/banner-foot-massage.jpeg" alt="Foot massage at Miraya Wellness" loading="lazy" /></button></figure>
       </div>
     </section>
   </main>
+
+  <dialog class="gallery-viewer" id="galleryViewer" aria-label="Gallery image viewer">
+    <div class="gallery-viewer-content">
+      <button type="button" class="gallery-viewer-close" id="galleryClose" aria-label="Close image viewer">&times;</button>
+      <div class="gallery-viewer-stage" id="galleryStage">
+        <button type="button" class="gallery-viewer-nav" id="galleryPrevious" aria-label="Previous image">&#8249;</button>
+        <img id="galleryImage" alt="" />
+        <button type="button" class="gallery-viewer-nav" id="galleryNext" aria-label="Next image">&#8250;</button>
+      </div>
+      <p class="gallery-viewer-caption" id="galleryCaption" aria-live="polite" aria-atomic="true"></p>
+      <div class="gallery-thumbnails" id="galleryThumbnails" role="group" aria-label="Choose a gallery image"></div>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container footer-wrap">
